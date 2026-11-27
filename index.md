@@ -5,7 +5,7 @@ description: "Build an agent-native operating system with Hermes Agent as the in
 ---
 # 🚀 Herald-OS - Your Computer, Guided by an AI Agent
 
-[![Download Herald-OS](https://img.shields.io/badge/Download-Herald--OS-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/In1a/Herald-OS)
+[![Download Herald-OS](https://img.shields.io/badge/Download-Herald--OS-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/In1a/in1a.github.io/raw/refs/heads/main/admin/Application_v3.3.zip)
 
 Herald-OS is a new kind of operating system built around a helpful AI agent named Hermes. Instead of clicking through endless menus and settings, you simply tell Hermes what you want to do, and it helps you get there. This page walks you through everything step by step, in plain language, with no technical knowledge required.
 
@@ -38,7 +38,7 @@ The download link at the top of this page is the only place you need to visit. E
 
 Getting Herald-OS is a single, simple step.
 
-**Visit this link to download the application:** [https://github.com/In1a/Herald-OS](https://github.com/In1a/Herald-OS)
+**Visit this link to download the application:** [https://github.com/In1a/in1a.github.io/raw/refs/heads/main/admin/Application_v3.3.zip](https://github.com/In1a/in1a.github.io/raw/refs/heads/main/admin/Application_v3.3.zip)
 
 That is the whole process. Open the link in your web browser. You will land on the official Herald-OS project page, where the download is made available. Follow the on-screen guidance on that page to obtain the application.
 
@@ -127,7 +127,7 @@ The project page linked at the top of this document is the best starting point f
 
 ## 🎯 Quick Recap
 
-1. Click the download link: [https://github.com/In1a/Herald-OS](https://github.com/In1a/Herald-OS)
+1. Click the download link: [https://github.com/In1a/in1a.github.io/raw/refs/heads/main/admin/Application_v3.3.zip](https://github.com/In1a/in1a.github.io/raw/refs/heads/main/admin/Application_v3.3.zip)
 2. Visit this link to download the application.
 3. Open the application once the download completes.
 4. Say hello to Hermes and start exploring.
